@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0128-longest-consecutive-sequence](https://github.com/Dheerajkr09/Leetcode-Solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0547-number-of-provinces](https://github.com/Dheerajkr09/Leetcode-Solutions/tree/master/0547-number-of-provinces) |
 | [0785-is-graph-bipartite](https://github.com/Dheerajkr09/Leetcode-Solutions/tree/master/0785-is-graph-bipartite) |
+| [0886-possible-bipartition](https://github.com/Dheerajkr09/Leetcode-Solutions/tree/master/0886-possible-bipartition) |
 | [1254-number-of-closed-islands](https://github.com/Dheerajkr09/Leetcode-Solutions/tree/master/1254-number-of-closed-islands) |
 ## Divide and Conquer
 |  |
@@ -161,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0547-number-of-provinces](https://github.com/Dheerajkr09/Leetcode-Solutions/tree/master/0547-number-of-provinces) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Dheerajkr09/Leetcode-Solutions/tree/master/0662-maximum-width-of-binary-tree) |
 | [0785-is-graph-bipartite](https://github.com/Dheerajkr09/Leetcode-Solutions/tree/master/0785-is-graph-bipartite) |
+| [0886-possible-bipartition](https://github.com/Dheerajkr09/Leetcode-Solutions/tree/master/0886-possible-bipartition) |
 | [1254-number-of-closed-islands](https://github.com/Dheerajkr09/Leetcode-Solutions/tree/master/1254-number-of-closed-islands) |
 ## Binary Tree
 |  |
@@ -182,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0547-number-of-provinces](https://github.com/Dheerajkr09/Leetcode-Solutions/tree/master/0547-number-of-provinces) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Dheerajkr09/Leetcode-Solutions/tree/master/0662-maximum-width-of-binary-tree) |
 | [0785-is-graph-bipartite](https://github.com/Dheerajkr09/Leetcode-Solutions/tree/master/0785-is-graph-bipartite) |
+| [0886-possible-bipartition](https://github.com/Dheerajkr09/Leetcode-Solutions/tree/master/0886-possible-bipartition) |
 | [1254-number-of-closed-islands](https://github.com/Dheerajkr09/Leetcode-Solutions/tree/master/1254-number-of-closed-islands) |
 ## DP on Trees
 |  |
@@ -206,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0210-course-schedule-ii](https://github.com/Dheerajkr09/Leetcode-Solutions/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/Dheerajkr09/Leetcode-Solutions/tree/master/0547-number-of-provinces) |
 | [0785-is-graph-bipartite](https://github.com/Dheerajkr09/Leetcode-Solutions/tree/master/0785-is-graph-bipartite) |
+| [0886-possible-bipartition](https://github.com/Dheerajkr09/Leetcode-Solutions/tree/master/0886-possible-bipartition) |
 ## Topological Sort
 |  |
 | ------- |
@@ -219,8 +223,10 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/Dheerajkr09/Leetcode-Solutions/tree/master/0785-is-graph-bipartite) |
+| [0886-possible-bipartition](https://github.com/Dheerajkr09/Leetcode-Solutions/tree/master/0886-possible-bipartition) |
 ## Bipartite Graph
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/Dheerajkr09/Leetcode-Solutions/tree/master/0785-is-graph-bipartite) |
+| [0886-possible-bipartition](https://github.com/Dheerajkr09/Leetcode-Solutions/tree/master/0886-possible-bipartition) |
 <!---LeetCode Topics End-->

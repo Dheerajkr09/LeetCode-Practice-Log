@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0785-is-graph-bipartite](https://github.com/Dheerajkr09/Leetcode-Solutions/tree/master/0785-is-graph-bipartite) |
 | [0886-possible-bipartition](https://github.com/Dheerajkr09/Leetcode-Solutions/tree/master/0886-possible-bipartition) |
 | [1254-number-of-closed-islands](https://github.com/Dheerajkr09/Leetcode-Solutions/tree/master/1254-number-of-closed-islands) |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/Dheerajkr09/Leetcode-Solutions/tree/master/1319-number-of-operations-to-make-network-connected) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -164,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0785-is-graph-bipartite](https://github.com/Dheerajkr09/Leetcode-Solutions/tree/master/0785-is-graph-bipartite) |
 | [0886-possible-bipartition](https://github.com/Dheerajkr09/Leetcode-Solutions/tree/master/0886-possible-bipartition) |
 | [1254-number-of-closed-islands](https://github.com/Dheerajkr09/Leetcode-Solutions/tree/master/1254-number-of-closed-islands) |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/Dheerajkr09/Leetcode-Solutions/tree/master/1319-number-of-operations-to-make-network-connected) |
 ## Binary Tree
 |  |
 | ------- |
@@ -186,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0785-is-graph-bipartite](https://github.com/Dheerajkr09/Leetcode-Solutions/tree/master/0785-is-graph-bipartite) |
 | [0886-possible-bipartition](https://github.com/Dheerajkr09/Leetcode-Solutions/tree/master/0886-possible-bipartition) |
 | [1254-number-of-closed-islands](https://github.com/Dheerajkr09/Leetcode-Solutions/tree/master/1254-number-of-closed-islands) |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/Dheerajkr09/Leetcode-Solutions/tree/master/1319-number-of-operations-to-make-network-connected) |
 ## DP on Trees
 |  |
 | ------- |
@@ -210,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0547-number-of-provinces](https://github.com/Dheerajkr09/Leetcode-Solutions/tree/master/0547-number-of-provinces) |
 | [0785-is-graph-bipartite](https://github.com/Dheerajkr09/Leetcode-Solutions/tree/master/0785-is-graph-bipartite) |
 | [0886-possible-bipartition](https://github.com/Dheerajkr09/Leetcode-Solutions/tree/master/0886-possible-bipartition) |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/Dheerajkr09/Leetcode-Solutions/tree/master/1319-number-of-operations-to-make-network-connected) |
 ## Topological Sort
 |  |
 | ------- |
